@@ -1,0 +1,8 @@
+SHATOP-CRYPT includes BCrypt.Net-Next.
+
+Copyright 2006-2019 Chris McKee, Ryan D. Emerl, Damien Miller.
+
+Project: https://github.com/BcryptNet/bcrypt.net
+License information: https://github.com/BcryptNet/bcrypt.net/blob/master/licence.txt
+
+The BCrypt.Net-Next dependency is third-party software.

@@ -1,0 +1,9 @@
+*.exe
+*.backup
+*.backup2
+bcrypt_probe
+bcrypt_probe.c
+bcrypt_test.cs
+bcrypt_test.exe
+Output/
+*.log
